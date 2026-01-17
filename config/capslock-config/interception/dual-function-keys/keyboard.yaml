@@ -1,0 +1,9 @@
+TIMING:
+    TAP_MILLISEC: 200 # 单击时长判定
+    DOUBLE_TAP_MILLISEC: 150 # 可选配置
+
+MAPPINGS:
+    - KEY: KEY_CAPSLOCK
+      TAP: KEY_ESC
+      HOLD: KEY_LEFTCTRL
+
